@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bí mật</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+    #content {
+      display: none;
+    }
+    img {
+      max-width: 80%;
+      margin-top: 20px;
+    }
+    .hint {
+      color: #555;
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>hehe</h2>
+  <div class="hint">Gợi ý: Sinh nhật NP</div>
+
+  <input type="password" id="password" placeholder="Nhập câu trả lời">
+  <button onclick="checkPass()">Mở</button>
+
+  <p id="error" style="color:red;"></p>
+
+  <div id="content">
+    <h3>✨ Mở rồi nè</h3>
+    <img src="anh1.jpg">
+   </div>
+
+  <script>
+    function checkPass() {
+      const pass = document.getElementById("password").value;
+      const correctPass = "19012008"; // 👉 đáp án
+
+      if (pass === correctPass) {
+        document.getElementById("content").style.display = "block";
+        document.getElementById("error").innerText = "";
+      } else {
+        document.getElementById("error").innerText = "Sai rồi 😢";
+      }
+    }
+  </script>
+
+</body>
+</html>
